@@ -136,6 +136,16 @@ export const fr = {
       intro: "OBS Dynamics vous prévient au démarrage quand une nouvelle version est disponible. Pour l'installer :",
       etapes: ['Fermez OBS Dynamics.', 'Téléchargez le nouvel installeur depuis cette page.', "Lancez-le : il remplace l'ancienne version."],
       apres: 'Vos réglages, captures et identifiants sont conservés.',
+      integreeTitre: 'Version installée sous Windows : mise à jour intégrée',
+      integreeIntro: "Aucun téléchargement à faire vous-même. Dans OBS Dynamics :",
+      integreeEtapes: [
+        'Ouvrez **Réglages**, carte **Version**, puis cliquez sur **Rechercher une mise à jour**.',
+        "Si une version plus récente existe, cliquez sur **Mettre à jour**. Le bouton **Mise à jour disponible** de la barre latérale fait la même chose.",
+        "OBS Dynamics télécharge `OBS-Dynamics-Setup.exe` depuis la dernière release GitHub, vérifie son empreinte SHA-256 avec le fichier `SHA256SUMS.txt` de cette même release, lance l'installeur puis se ferme.",
+      ],
+      integreeSecurite: "Si l'empreinte ne correspond pas, le fichier n'est pas lancé. Vos réglages sont conservés. La fenêtre de l'installeur affiche sa version dans son titre.",
+      manuelleTitre: 'Version portable et Mac : mise à jour manuelle',
+      manuelleIntro: "La version portable (`Dynamics.exe` seul) et la version Mac ne se mettent pas à jour toutes seules : le bouton ouvre cette page. Suivez alors les étapes ci-dessous (Mac : voir la section Mac).",
     },
     premiersPas: {
       titre: 'Premiers pas en 3 étapes',

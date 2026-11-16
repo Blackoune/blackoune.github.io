@@ -117,7 +117,14 @@ const jsonLd = {
 
     <section class="bloc" aria-labelledby="titre-mise-a-jour" id="mise-a-jour">
       <h2 id="titre-mise-a-jour" class="bloc-titre">{t.miseAJour.titre}</h2>
-      <p>{t.miseAJour.intro}</p>
+      <h3>{t.miseAJour.integreeTitre}</h3>
+      <p>{t.miseAJour.integreeIntro}</p>
+      <ol class="etapes-courtes">
+        {t.miseAJour.integreeEtapes.map((e) => <li><Texte texte={e} /></li>)}
+      </ol>
+      <p class="texte-doux">{t.miseAJour.integreeSecurite}</p>
+      <h3>{t.miseAJour.manuelleTitre}</h3>
+      <p><Texte texte={t.miseAJour.manuelleIntro} /></p>
       <ol class="etapes-courtes">
         {t.miseAJour.etapes.map((e) => <li>{e}</li>)}
       </ol>
