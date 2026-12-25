@@ -138,8 +138,8 @@ export const en: Textes = {
       integreeTitre: 'Installed Windows version: built-in update',
       integreeIntro: 'No need to download anything yourself. In OBS Dynamics:',
       integreeEtapes: [
-        'Open **Settings**, the **Version** card, then click **Check for updates**.',
-        'If a newer version exists, click **Update**. The **Update available** button in the sidebar does the same.',
+        'Open **Settings**, then click **Check for updates**.',
+        'If a newer version exists, the update starts on its own (in version 1.0.7, click **Update**). The **Update available** button in the sidebar does the same.',
         'OBS Dynamics downloads `OBS-Dynamics-Setup.exe` from the latest GitHub release, checks its SHA-256 checksum against the `SHA256SUMS.txt` file of that same release, runs the installer, then closes.',
       ],
       integreeSecurite: 'If the checksum does not match, the file is not run. Your settings are kept. The installer window shows its version in its title.',

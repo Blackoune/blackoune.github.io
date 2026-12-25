@@ -139,8 +139,8 @@ export const fr = {
       integreeTitre: 'Version installée sous Windows : mise à jour intégrée',
       integreeIntro: "Aucun téléchargement à faire vous-même. Dans OBS Dynamics :",
       integreeEtapes: [
-        'Ouvrez **Réglages**, carte **Version**, puis cliquez sur **Rechercher une mise à jour**.',
-        "Si une version plus récente existe, cliquez sur **Mettre à jour**. Le bouton **Mise à jour disponible** de la barre latérale fait la même chose.",
+        'Ouvrez **Réglages**, puis cliquez sur **Rechercher une mise à jour**.',
+        "Si une version plus récente existe, la mise à jour démarre toute seule (en version 1.0.7, cliquez sur **Mettre à jour**). Le bouton **Mise à jour disponible** de la barre latérale fait la même chose.",
         "OBS Dynamics télécharge `OBS-Dynamics-Setup.exe` depuis la dernière release GitHub, vérifie son empreinte SHA-256 avec le fichier `SHA256SUMS.txt` de cette même release, lance l'installeur puis se ferme.",
       ],
       integreeSecurite: "Si l'empreinte ne correspond pas, le fichier n'est pas lancé. Vos réglages sont conservés. La fenêtre de l'installeur affiche sa version dans son titre.",
